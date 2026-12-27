@@ -12,7 +12,7 @@ A C++ console program that stores classes and the students in each class, then l
 ## Run
 
 ```
-g++ main.cpp -o school
+g++ main.cpp school.cpp -o school
 ./school
 ```
 
