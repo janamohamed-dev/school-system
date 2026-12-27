@@ -18,9 +18,9 @@ g++ main.cpp -o school
 
 ## Example
 
-![Menu](images/menu.png)
+![Menu](menu.png)
 
-![Class and students list](images/table.png)
+![Class and students list](table.png)
 
 ```
 Enter the number of classes: 2
